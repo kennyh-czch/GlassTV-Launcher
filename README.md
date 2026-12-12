@@ -1,5 +1,8 @@
 # GlassTV - Android Launcher
 
+<img width="1311" height="728" alt="image" src="https://github.com/user-attachments/assets/4870503f-f93f-4df3-a30c-6f87535bcce6" />
+
+
 
 
 **Podporovaná zařízení a požadavky:** Chytré televizory a multimediální boxy se systémem **Android TV** a **Google TV** (rozhraní *Leanback*, zobrazení na šířku). Plně přizpůsobeno pro ovládání dálkovým ovladačem (bez nutnosti dotykové obrazovky), s podporou hlasového vyhledávání i připojení k internetu.
