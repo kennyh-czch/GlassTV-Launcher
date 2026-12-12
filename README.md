@@ -1,1 +1,1 @@
-# GlassTV-Launcher
+# GlassTV - Launcher
