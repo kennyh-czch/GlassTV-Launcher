@@ -14,7 +14,7 @@
   - **Filmy a seriály:** Okamžité vyhledání titulu s plakátem, hodnocením v %, popisem děje a spuštěním traileru jedním kliknutím na YouTube *(funguje ihned i bez API klíče)*.
   - **AI odpovědi a živá data z webu *(volitelné)*:** Díky propojení s Google Gemini a vyhledáváním na internetu odpoví na aktuální dotazy, zprávy nebo počasí kdekoli na světě.
 
-- **🧊 Jednoduchý Liquid Glass design**  
+- **🧊 Jednoduchý design**  
   Čistá domovská obrazovka bez reklam a vnucených doporučení. Průsvitné skleněné karty, jemné rozmazání pozadí a okamžitá odezva.
 
 - **📱 Pohodlné nastavení z mobilu přes QR kód**  
