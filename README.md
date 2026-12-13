@@ -9,7 +9,7 @@
 ## ✨ Co GlassTV umí
 
 - **🎙️ Hlasové ovládání a chytrý asistent**  
-  Stačí stisknout mikrofon na ovladači a mluvit česky – asistent rozumí přirozené řeči (a zvládne i klasické zadávání textem):
+  Stačí stisknout ikonu mikrofon a mluvit česky – asistent rozumí přirozené řeči (a zvládne i klasické zadávání textem):
   - **Ovládání hlasem na jeden příkaz:** Hlasem spustíte libovolnou aplikaci, vyhledáte film, zjistíte aktuální informace nebo ovládnete chytrou domácnost.
   - **Filmy a seriály:** Okamžité vyhledání titulu s plakátem, hodnocením v %, popisem děje a spuštěním traileru jedním kliknutím na YouTube *(funguje ihned i bez API klíče)*.
   - **AI odpovědi a živá data z webu *(volitelné)*:** Díky propojení s Google Gemini a vyhledáváním na internetu odpoví na aktuální dotazy, zprávy nebo počasí kdekoli na světě.
