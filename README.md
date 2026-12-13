@@ -2,7 +2,47 @@
 
 <img width="1311" height="728" alt="image" src="https://github.com/user-attachments/assets/4870503f-f93f-4df3-a30c-6f87535bcce6" />
 
+## ✨ Co GlassTV umí
 
+- **🧊 Jednoduchý design**  
+  Čistá domovská obrazovka bez reklam a zbytečného balastu. Průsvitné skleněné karty, jemné rozmazání pozadí a rychlá odezva.
+
+- **🎙️ Hlasové ovládání a chytrý asistent**  
+  Vyhledávání a ovládání hlasem i textem přímo přes mikrofon v ovladači:
+  - **Filmy a seriály:** Okamžité vyhledání titulu s plakátem, hodnocením v %, popisem děje a spuštěním traileru jedním kliknutím na YouTube.
+  - **AI odpovědi a živá data z webu *(volitelné)*:** Díky propojení s Google Gemini a vyhledáváním na internetu odpoví na aktuální dotazy, zprávy nebo počasí kdekoli na světě.
+  - **Spouštění aplikací hlasem:** Rychlé otevření nainstalovaných aplikací v TV.
+
+- **📱 Pohodlné nastavení z mobilu přes QR kód**  
+  Žádné zdlouhavé vyťukávání dlouhých tokenů na televizním ovladači. Stačí naskenovat QR kód telefonem a přes jednoduchou webovou stránku v domácí Wi-Fi jedním klepnutím nahrát vlastní tapety nebo uložit klíče pro Gemini a Home Assistant.
+
+- **🖼️ Online tapety, oblíbené a přizpůsobení plochy**  
+  - **Hlasové i textové hledání tapet:** Procházení online kolekcí, vyhledávání tapet na libovolné téma, ukládání do **Oblíbených** a automatické střídání tapet každou minutu.
+  - **Vlastní tapety z telefonu:** Nahrání vlastních fotek z galerie mobilu přímo na pozadí televize s automatickou optimalizací rozlišení.
+  - **Barevné motivy:** Vestavěné minimalistické barevné přechody.
+  - **Přizpůsobení aplikací:** Připnutí nejpoužívanějších aplikací a skrytí nechtěných systémových položek s možností kdykoli je obnovit.
+
+- **🏠 Integrace Home Assistant *(volitelné)***  
+  - Přehledová karta domácnosti se souhrnem aktivních světel, otevřených dveří, běžících zařízení a teplot v bytě.
+  - Ovládání světel (zapnutí/vypnutí, jas, RGB barvy), zásuvek, vysavače nebo scén hlasem i textem.
+
+- **⛅ Počasí bez nutnosti registrace**  
+  Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce – funguje okamžitě bez API klíče.
+
+---
+
+## 🚀 Instalace a první spuštění
+
+1. Nainstalujte balíček `GlassTV.apk` do svého Android TV / Google TV zařízení.
+2. Po prvním spuštění nastavte **GlassTV** jako výchozí aplikaci pro domovskou obrazovku.
+3. Otevřete **Nastavení** v launcheru, vyberte si tapetu nebo barevný motiv a případně naskenujte **QR kód** telefonem pro rychlé nahrání vlastních fotek či vložení API klíčů.
+
+---
+
+## 🔒 Soukromí a zabezpečení
+
+- **Lokální přenos přes QR kód:** Webové rozhraní běží pouze dočasně ve vaší domácí Wi-Fi síti po dobu otevření dialogu a je chráněno jednorázovým bezpečnostním klíčem relace.
+- **Data zůstávají v TV:** Všechny uložené klíče, tokeny i vlastní tapety jsou uloženy výhradně lokálně v paměti vašeho zařízení.
 
 
 **Podporovaná zařízení a požadavky:** Chytré televizory a multimediální boxy se systémem **Android TV** a **Google TV** (rozhraní *Leanback*, zobrazení na šířku). Plně přizpůsobeno pro ovládání dálkovým ovladačem (bez nutnosti dotykové obrazovky), s podporou hlasového vyhledávání i připojení k internetu.
