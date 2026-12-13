@@ -33,7 +33,8 @@
 - **⛅ Počasí bez nutnosti registrace**  
   Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce – funguje okamžitě bez API klíče.
 
----
+> **⚠️ Upozornění a zřeknutí se odpovědnosti**  
+> **GlassTV** je poskytován zcela zdarma „tak jak je“ (*as-is*), bez jakýchkoliv záruk na bezchybnou funkčnost na všech zařízeních. Instalaci aplikace, zapnutí režimu pro vývojáře i případné zakázání původního systémového launcheru přes ADB provádíte **výhradně na vlastní odpovědnost**. Autor nenese odpovědnost za případné potíže se systémem, ztrátu dat ani jiné škody vzniklé používáním nebo nesprávným nastavením aplikace. Projekt není oficiálním produktem společnosti Google ani žádného výrobce televizorů.
 
 ## 1. Příprava televizoru (Aktivace režimu pro vývojáře)
 Aby bylo možné později nastavit nový launcher jako hlavní obrazovku, musíte v televizoru nejprve zapnout skryté možnosti pro vývojáře:
