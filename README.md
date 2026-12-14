@@ -70,7 +70,7 @@ Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce 
 
 3. **Odeslání a instalace do TV přes aplikaci ADB TV:**  
    ▸ Z obchodu Google Play si v televizoru nainstalujte bezplatnou aplikaci **ADB TV: App Manager**, otevřete ji a potvrďte na obrazovce povolení ladění (*Vždy povolit* → **OK**).  
-   ▸ V levém panelu aplikace **ADB TV** vyberte **Instalovat aplikaci** *(Install)* a zvolte možnost **Instalovat z jiného zařízení** *(Install from another device)*.  
+   ▸ V levém panelu aplikace **ADB TV** vyberte **Instalovat aplikaci** *(Install)* a zvolte možnost **Instalovat z jiného zařízení** *( Povolte oprávnění k souborům)*.  
    ▸ Na obrazovce televizoru se zobrazí webová adresa ve tvaru **`adb.li/tvi`** a **párovací kód**.  
    ▸ Otevřete tuto adresu v internetovém prohlížeči na svém mobilu, tabletu nebo počítači, zadejte párovací kód z televize, v řádku pro výběr souboru vyberte stažený `.apk` balíček a odešlete jej k instalaci. *(Pokud jste aplikaci předtím zkoušeli nainstalovat přes běžný správce souborů, nejdříve ji v Nastavení TV odinstalujte.)*
 
