@@ -45,7 +45,7 @@ Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce 
 ## 📱 Kompatibilita a požadavky
 
 ▸ **Systém:** Android TV 9.0 – 14+ / Google TV *(rozhraní Leanback, zobrazení na šířku)*.  
-▸ **Doporučený hardware:** Minimálně **2 GB RAM** (ověřeno na *Xiaomi Mi Box S*, *Chromecast with Google TV*, *Google TV Streamer*, *Nvidia Shield TV* a chytrých TV značek Sony, Philips, TCL či Hisense s Android/Google TV).  
+▸ **Doporučený hardware:** Minimálně **2 GB RAM** (ověřeno na *Xiaomi Mi Box S*, *Chromecast Google TV*, *nVidia Shield*).  
 ▸ **Nepodporováno:** Samsung (Tizen), LG (webOS) a necertifikované krabičky s klasickým mobilním Androidem (AOSP).
 
 ---
