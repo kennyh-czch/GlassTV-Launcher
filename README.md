@@ -77,7 +77,7 @@ Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce 
 
 ## 2. Nastavení jako výchozí obrazovky (tlačítko Domů)
 
-1. Spusťte **GlassTV** ze seznamu aplikací, otevřete **boční panel** klikněte na položku **Vzhled TV**.
+1. Spusťte **GlassTV** ze seznamu aplikací, otevřete **boční panel** tlačítkem nahoře vedle lupy a klikněte na položku **Vzhled TV**.
 2. V otevřeném nastavení sjeďte úplně dolů a klikněte na tlačítko **Nastavit** *(u volby Výchozí launcher)*.
 3. V otevřené systémové nabídce sjeďte úplně dolů na položku **GlassTV Launcher**, přepněte přepínač na **Zapnuto** a potvrďte **OK**.
 4. Stiskněte tlačítko **Domů (domeček)** na dálkovém ovladači – od této chvíle se bude automaticky otevírat **GlassTV**.
