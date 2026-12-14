@@ -8,35 +8,38 @@
 
 ## ✨ Co GlassTV umí
 
-- **🎙️ Hlasové ovládání a chytrý asistent**  
-  Stačí stisknout ikonu mikrofon a mluvit česky – asistent rozumí přirozené řeči (a zvládne i klasické zadávání textem):
-  - **Ovládání hlasem na jeden příkaz:** Hlasem spustíte libovolnou aplikaci, vyhledáte film, zjistíte aktuální informace nebo ovládnete chytrou domácnost.
-  - **Filmy a seriály:** Okamžité vyhledání titulu s plakátem, hodnocením v %, popisem děje a spuštěním traileru jedním kliknutím na YouTube *(funguje ihned i bez API klíče)*.
-  - **AI odpovědi a živá data z webu *(volitelné)*:** Díky propojení s Google Gemini a vyhledáváním na internetu odpoví na aktuální dotazy, zprávy nebo počasí kdekoli na světě.
+### 🎙️ Hlasové ovládání a chytrý asistent
+Stačí stisknout ikonu mikrofon a mluvit česky – asistent rozumí přirozené řeči (a zvládne i klasické zadávání textem):
 
-- **🧊 Jednoduchý design**  
-  Čistá domovská obrazovka bez reklam a vnucených doporučení. Průsvitné skleněné karty, jemné rozmazání pozadí a okamžitá odezva.
+- **Ovládání hlasem na jeden příkaz:** Hlasem spustíte libovolnou aplikaci, vyhledáte film, zjistíte aktuální informace nebo ovládnete chytrou domácnost.
+- **Filmy a seriály:** Okamžité vyhledání titulu s plakátem, hodnocením v %, popisem děje a spuštěním traileru jedním kliknutím na YouTube *(funguje ihned i bez API klíče)*.
+- **AI odpovědi a živá data z webu *(volitelné)*:** Díky propojení s Google Gemini a vyhledáváním na internetu odpoví na aktuální dotazy, zprávy nebo počasí kdekoli na světě.
 
-- **📱 Pohodlné nastavení z mobilu přes QR kód**  
-  Žádné zdlouhavé vyťukávání dlouhých tokenů na televizním ovladači. Stačí naskenovat QR kód telefonem a přes jednoduchou webovou stránku v domácí Wi-Fi jedním klepnutím nahrát vlastní tapety nebo uložit klíče pro Gemini a Home Assistant.
+### 🧊 Jednoduchý design
+Čistá domovská obrazovka bez reklam a vnucených doporučení. Průsvitné skleněné karty, jemné rozmazání pozadí a okamžitá odezva.
 
-- **🖼️ Online tapety, oblíbené a přizpůsobení plochy**  
-  - **Hlasové i textové hledání tapet:** Procházení online kolekcí, vyhledávání tapet na libovolné téma, ukládání do **Oblíbených** a automatické střídání tapet každou minutu.
-  - **Vlastní tapety z telefonu:** Nahrání vlastních fotek z galerie mobilu přímo na pozadí televize s automatickou optimalizací rozlišení.
-  - **Barevné motivy:** Vestavěné minimalistické barevné přechody.
-  - **Úprava aplikací na ploše:** Připnutí a seřazení nejpoužívanějších aplikací a skrytí nechtěných systémových položek s možností kdykoli je obnovit.
+### 📱 Pohodlné nastavení z mobilu přes QR kód
+Žádné zdlouhavé vyťukávání dlouhých tokenů na televizním ovladači. Stačí naskenovat QR kód telefonem a přes jednoduchou webovou stránku v domácí Wi-Fi jedním klepnutím nahrát vlastní tapety nebo uložit klíče pro Gemini a Home Assistant.
 
-- **🏠 Integrace Home Assistant *(volitelné)***  
-  - Přehledová karta domácnosti se souhrnem aktivních světel, otevřených dveří, běžících zařízení a teplot v bytě *(pokud integraci nepoužíváte, karta se automaticky skryje)*.
-  - Ovládání světel (zapnutí/vypnutí, jas, RGB barvy), zásuvek, vysavače nebo scén hlasem i textem.
+### 🖼️ Online tapety, oblíbené a přizpůsobení plochy
+- **Hlasové i textové hledání tapet:** Procházení online kolekcí, vyhledávání tapet na libovolné téma, ukládání do **Oblíbených** a automatické střídání tapet každou minutu.
+- **Vlastní tapety z telefonu:** Nahrání vlastních fotek z galerie mobilu přímo na pozadí televize s automatickou optimalizací rozlišení.
+- **Barevné motivy:** Vestavěné minimalistické barevné přechody.
+- **Úprava aplikací na ploše:** Připnutí a seřazení nejpoužívanějších aplikací a skrytí nechtěných systémových položek s možností kdykoli je obnovit.
 
-- **⛅ Počasí bez nutnosti registrace**  
-  Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce – funguje okamžitě bez API klíče.
+### 🏠 Integrace Home Assistant *(volitelné)*
+- Přehledová karta domácnosti se souhrnem aktivních světel, otevřených dveří, běžících zařízení a teplot v bytě *(pokud integraci nepoužíváte, karta se automaticky skryje)*.
+- Ovládání světel (zapnutí/vypnutí, jas, RGB barvy), zásuvek, vysavače nebo scén hlasem i textem.
 
+### ⛅ Počasí bez nutnosti registrace
+Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce – funguje okamžitě bez API klíče.
+
+---
 
 > **⚠️ Upozornění**  
 > **GlassTV** je poskytován zcela zdarma „tak jak je“ (*as-is*), bez jakýchkoliv záruk na bezchybnou funkčnost na všech zařízeních. Instalaci aplikace, zapnutí režimu pro vývojáře i případné zakázání původního systémového launcheru přes ADB provádíte **výhradně na vlastní odpovědnost**. Autor nenese odpovědnost za případné potíže se systémem, ztrátu dat ani jiné škody vzniklé používáním nebo nesprávným nastavením aplikace. Projekt není oficiálním produktem společnosti Google ani žádného výrobce televizorů.
 
+---
 
 ## 1. Příprava televizoru (Aktivace režimu pro vývojáře)
 Aby bylo možné později nastavit nový launcher jako hlavní obrazovku, musíte v televizoru nejprve zapnout skryté možnosti pro vývojáře:
@@ -52,8 +55,8 @@ Aby bylo možné později nastavit nový launcher jako hlavní obrazovku, musít
 1. Stáhněte instalační balíček `GlassTV.apk` do televizoru a nainstalujte jej pomocí výchozího správce souborů nebo libovolného instalátoru z obchodu Google Play *(pokud vás systém vyzve, povolte v nastavení instalaci aplikací z neznámých zdrojů)*.
 2. Po dokončení instalace se **Glass TV Launcher** zobrazí v nabídce jako běžná aplikace.
 
-> **POZOR – DŮLEŽITÉ UPOZORNĚNÍ!!!**
-> **Nový launcher si NEJPRVE důkladně vyzkoušejte spuštěním z nabídky aplikací!!! Původní systémový launcher zakažte AŽ VE CHVÍLI, kdy si ověříte, že vám Glass TV Launcher na vašem televizoru plně vyhovuje a funguje bez problémů!!! Pokud byste původní prostředí zakázali dříve, mohli byste zůstat bez domovské obrazovky!**
+   > **POZOR – DŮLEŽITÉ UPOZORNĚNÍ!!!**  
+   > **Nový launcher si NEJPRVE důkladně vyzkoušejte spuštěním z nabídky aplikací!!! Původní systémový launcher zakažte AŽ VE CHVÍLI, kdy si ověříte, že vám Glass TV Launcher na vašem televizoru plně vyhovuje a funguje bez problémů!!! Pokud byste původní prostředí zakázali dříve, mohli byste zůstat bez domovské obrazovky!**
 
 3. Jakmile jste s launcherem spokojeni a chcete jej nastavit natrvalo, stáhněte si z obchodu Google Play aplikaci **ADB TV: App Manager** (případně *Launcher Manager*).
 4. Při prvním spuštění aplikace **ADB TV** potvrďte na obrazovce televizoru dotaz na povolení ladění (*Vždy povolit* → **OK**).
@@ -81,6 +84,5 @@ Základní vyhledávání filmů, seriálů a trailerů funguje ihned po instala
 
 ## 5. O projektu
 Glass TV Launcher vznikl z osobní záliby a zvědavosti, jak fungují aplikace pro Android TV – s cílem ověřit, zda dokáže člověk bez předchozích znalostí programování vytvořit s pomocí umělé inteligence a dostatku času plně funkční a vizuálně atraktivní prostředí. Celá aplikace byla navržena od úplného základu podle vlastní představivosti a zkušeností s různými operačními systémy (především Apple tvOS), bez použití jakýchkoli hotových šablon.
-
 
 Pokud byste měli jakékoliv nápady na vylepšení, narazili na chybu nebo se jen chtěli podělit o dojmy z používání, budu rád, když mi napíšete na kennyh@seznam.cz
