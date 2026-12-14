@@ -8,30 +8,30 @@
 
 ## ✨ Co GlassTV umí
 
-### 🎙️ Hlasové ovládání a chytrý asistent
+**🎙️ Hlasové ovládání a chytrý asistent**  
 Stačí stisknout ikonu mikrofon a mluvit česky – asistent rozumí přirozené řeči (a zvládne i klasické zadávání textem):
 
-- **Ovládání hlasem na jeden příkaz:** Hlasem spustíte libovolnou aplikaci, vyhledáte film, zjistíte aktuální informace nebo ovládnete chytrou domácnost.
-- **Filmy a seriály:** Okamžité vyhledání titulu s plakátem, hodnocením v %, popisem děje a spuštěním traileru jedním kliknutím na YouTube *(funguje ihned i bez API klíče)*.
-- **AI odpovědi a živá data z webu *(volitelné)*:** Díky propojení s Google Gemini a vyhledáváním na internetu odpoví na aktuální dotazy, zprávy nebo počasí kdekoli na světě.
+▸ **Ovládání hlasem na jeden příkaz:** Hlasem spustíte libovolnou aplikaci, vyhledáte film, zjistíte aktuální informace nebo ovládnete chytrou domácnost.  
+▸ **Filmy a seriály:** Okamžité vyhledání titulu s plakátem, hodnocením v %, popisem děje a spuštěním traileru jedním kliknutím na YouTube *(funguje ihned i bez API klíče)*.  
+▸ **AI odpovědi a živá data z webu *(volitelné)*:** Díky propojení s Google Gemini a vyhledáváním na internetu odpoví na aktuální dotazy, zprávy nebo počasí kdekoli na světě.
 
-### 🧊 Jednoduchý design
+**🧊 Jednoduchý design**  
 Čistá domovská obrazovka bez reklam a vnucených doporučení. Průsvitné skleněné karty, jemné rozmazání pozadí a okamžitá odezva.
 
-### 📱 Pohodlné nastavení z mobilu přes QR kód
+**📱 Pohodlné nastavení z mobilu přes QR kód**  
 Žádné zdlouhavé vyťukávání dlouhých tokenů na televizním ovladači. Stačí naskenovat QR kód telefonem a přes jednoduchou webovou stránku v domácí Wi-Fi jedním klepnutím nahrát vlastní tapety nebo uložit klíče pro Gemini a Home Assistant.
 
-### 🖼️ Online tapety, oblíbené a přizpůsobení plochy
-- **Hlasové i textové hledání tapet:** Procházení online kolekcí, vyhledávání tapet na libovolné téma, ukládání do **Oblíbených** a automatické střídání tapet každou minutu.
-- **Vlastní tapety z telefonu:** Nahrání vlastních fotek z galerie mobilu přímo na pozadí televize s automatickou optimalizací rozlišení.
-- **Barevné motivy:** Vestavěné minimalistické barevné přechody.
-- **Úprava aplikací na ploše:** Připnutí a seřazení nejpoužívanějších aplikací a skrytí nechtěných systémových položek s možností kdykoli je obnovit.
+**🖼️ Online tapety, oblíbené a přizpůsobení plochy**  
+▸ **Hlasové i textové hledání tapet:** Procházení online kolekcí, vyhledávání tapet na libovolné téma, ukládání do **Oblíbených** a automatické střídání tapet každou minutu.  
+▸ **Vlastní tapety z telefonu:** Nahrání vlastních fotek z galerie mobilu přímo na pozadí televize s automatickou optimalizací rozlišení.  
+▸ **Barevné motivy:** Vestavěné minimalistické barevné přechody.  
+▸ **Úprava aplikací na ploše:** Připnutí a seřazení nejpoužívanějších aplikací a skrytí nechtěných systémových položek s možností kdykoli je obnovit.
 
-### 🏠 Integrace Home Assistant *(volitelné)*
-- Přehledová karta domácnosti se souhrnem aktivních světel, otevřených dveří, běžících zařízení a teplot v bytě *(pokud integraci nepoužíváte, karta se automaticky skryje)*.
-- Ovládání světel (zapnutí/vypnutí, jas, RGB barvy), zásuvek, vysavače nebo scén hlasem i textem.
+**🏠 Integrace Home Assistant *(volitelné)***  
+▸ Přehledová karta domácnosti se souhrnem aktivních světel, otevřených dveří, běžících zařízení a teplot v bytě *(pokud integraci nepoužíváte, karta se automaticky skryje)*.  
+▸ Ovládání světel (zapnutí/vypnutí, jas, RGB barvy), zásuvek, vysavače nebo scén hlasem i textem.
 
-### ⛅ Počasí bez nutnosti registrace
+**⛅ Počasí bez nutnosti registrace**  
 Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce – funguje okamžitě bez API klíče.
 
 ---
@@ -55,14 +55,14 @@ Aby bylo možné později nastavit nový launcher jako hlavní obrazovku, musít
 1. Stáhněte instalační balíček `GlassTV.apk` do televizoru a nainstalujte jej pomocí výchozího správce souborů nebo libovolného instalátoru z obchodu Google Play *(pokud vás systém vyzve, povolte v nastavení instalaci aplikací z neznámých zdrojů)*.
 2. Po dokončení instalace se **Glass TV Launcher** zobrazí v nabídce jako běžná aplikace.
 
-   > **POZOR – DŮLEŽITÉ UPOZORNĚNÍ!!!**  
-   > **Nový launcher si NEJPRVE důkladně vyzkoušejte spuštěním z nabídky aplikací!!! Původní systémový launcher zakažte AŽ VE CHVÍLI, kdy si ověříte, že vám Glass TV Launcher na vašem televizoru plně vyhovuje a funguje bez problémů!!! Pokud byste původní prostředí zakázali dříve, mohli byste zůstat bez domovské obrazovky!**
+> **POZOR – DŮLEŽITÉ UPOZORNĚNÍ!!!**  
+> **Nový launcher si NEJPRVE důkladně vyzkoušejte spuštěním z nabídky aplikací!!! Původní systémový launcher zakažte AŽ VE CHVÍLI, kdy si ověříte, že vám Glass TV Launcher na vašem televizoru plně vyhovuje a funguje bez problémů!!! Pokud byste původní prostředí zakázali dříve, mohli byste zůstat bez domovské obrazovky!**
 
 3. Jakmile jste s launcherem spokojeni a chcete jej nastavit natrvalo, stáhněte si z obchodu Google Play aplikaci **ADB TV: App Manager** (případně *Launcher Manager*).
 4. Při prvním spuštění aplikace **ADB TV** potvrďte na obrazovce televizoru dotaz na povolení ladění (*Vždy povolit* → **OK**).
-5. V seznamu aplikací najděte a **zakažte** původní systémový launcher:
-   - **Zařízení se systémem Google TV:** `com.google.android.apps.tv.launcherx`
-   - **Zařízení se systémem Android TV:** `com.google.android.tvlauncher`
+5. V seznamu aplikací najděte a **zakažte** původní systémový launcher:  
+   ▸ **Zařízení se systémem Google TV:** `com.google.android.apps.tv.launcherx`  
+   ▸ **Zařízení se systémem Android TV:** `com.google.android.tvlauncher`
 6. Stiskněte tlačítko **Domů (domeček)** na ovladači – systém automaticky nastaví **Glass TV Launcher** jako výchozí domovskou obrazovku. *(Původní launcher se tím z televizoru nesmaže, pouze se uspí; kdykoli jej můžete v aplikaci ADB TV jedním kliknutím znovu povolit.)*
 
 ---
@@ -77,8 +77,8 @@ Základní vyhledávání filmů, seriálů a trailerů funguje ihned po instala
 ---
 
 ## 4. Soukromí a zabezpečení
-- **Lokální přenos přes QR kód:** Webové rozhraní běží pouze dočasně ve vaší domácí Wi-Fi síti po dobu otevření dialogu a je chráněno jednorázovým bezpečnostním klíčem relace.
-- **Data zůstávají v TV:** Všechny uložené klíče, tokeny i vlastní tapety jsou uloženy výhradně lokálně v paměti vašeho zařízení.
+▸ **Lokální přenos přes QR kód:** Webové rozhraní běží pouze dočasně ve vaší domácí Wi-Fi síti po dobu otevření dialogu a je chráněno jednorázovým bezpečnostním klíčem relace.  
+▸ **Data zůstávají v TV:** Všechny uložené klíče, tokeny i vlastní tapety jsou uloženy výhradně lokálně v paměti vašeho zařízení.
 
 ---
 
