@@ -101,7 +101,7 @@ Protože původní systémový launcher zůstal po celou dobu zapnutý, návrat 
 
 ## 4. Získání bezplatného klíče Gemini API *(volitelné)*
 
-Základní vyhledávání filmů, seriálů a trailerů funguje ihned po instalaci bez jakéhokoliv nastavování. Pokud ale chcete využít **GlassTV naplno** – tedy odemknout chytrého hlasového asistenta, podrobné filmové karty (děj, hodnocení, tvůrci), aktuální odpovědi z webu, předpověď počasí nebo ovládání chytré domácnosti (Home Assistant) běžnou řečí – stačí do aplikace vložit vlastní **Google Gemini API klíč**.
+Pokud chcete využít **GlassTV naplno** – tedy odemknout chytrého hlasového asistenta, podrobné filmové karty (děj, hodnocení, tvůrci), aktuální odpovědi z webu, předpověď počasí nebo ovládání chytré domácnosti (Home Assistant) běžnou řečí – stačí do aplikace vložit vlastní **Google Gemini API klíč**.
 
 * **Je to zcela zdarma:** Google nabízí bezplatný tarif (*Free tier*), který pro běžné domácí používání na televizi bohatě stačí a **nevyžaduje zadání platební karty**.
 * **Bezpečně a lokálně:** Váš klíč zůstává uložený výhradně v paměti vaší televize a slouží pouze pro přímou komunikaci mezi launcherem a službou Google Gemini.
