@@ -96,4 +96,4 @@ Základní vyhledávání filmů, seriálů a trailerů funguje ihned po instala
 
 Glass TV Launcher vznikl z osobní záliby a zvědavosti, jak fungují aplikace pro Android TV – s cílem ověřit, zda dokáže člověk bez předchozích znalostí programování vytvořit s pomocí umělé inteligence a dostatku času plně funkční a vizuálně atraktivní prostředí. Celá aplikace byla navržena od úplného základu podle vlastní představivosti a zkušeností s různými operačními systémy (především Apple tvOS), bez použití jakýchkoli hotových šablon.
 
-Pokud byste měli jakékoliv nápady na vylepšení, narazili na chybu nebo se jen chtěli podělit o dojmy z používání, budu rád, když mi napíšete na kennyh@seznam.cz
+Pokud byste měli jakékoliv nápady na vylepšení, narazili na chybu nebo se jen chtěli podělit o dojmy z používání, budu rád, když mi napíšete na YouTube nebo zde na GitHub
