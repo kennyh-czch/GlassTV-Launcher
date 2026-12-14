@@ -95,17 +95,23 @@ Protože původní systémový launcher zůstal po celou dobu zapnutý, návrat 
 
 1. Otevřete v televizoru systémové **Nastavení → Aplikace → Zobrazit všechny aplikace**.
 2. Najděte v seznamu **GlassTV**, otevřete jej a zvolte **Odinstalovat** → **OK**.
-3. Stiskněte tlačítko **Zpět (šipka zpět)** na ovladači – televizor se okamžitě vrátí do svého původního prostředí. *(Volitelně můžete v Možnostech pro vývojáře opět vypnout ladění.)*
+3. Stiskněte tlačítko **Zpět** na ovladači – televizor se okamžitě vrátí do svého původního prostředí. *(Volitelně můžete v Možnostech pro vývojáře opět vypnout ladění.)*
 
 ---
 
 ## 4. Získání bezplatného klíče Gemini API *(volitelné)*
 
-Základní vyhledávání filmů, seriálů a trailerů funguje ihned po instalaci. Pro plnou funkčnost AI asistenta, odpovědí z webu a hlasového ovládání chytré domácnosti stačí vložit bezplatný API klíč (tzv. *Free tier*):
+Základní vyhledávání filmů, seriálů a trailerů funguje ihned po instalaci bez jakéhokoliv nastavování. Pokud ale chcete využít **GlassTV naplno** – tedy odemknout chytrého hlasového asistenta, podrobné filmové karty (děj, hodnocení, tvůrci), aktuální odpovědi z webu, předpověď počasí nebo ovládání chytré domácnosti (Home Assistant) běžnou řečí – stačí do aplikace vložit vlastní **Google Gemini API klíč**.
 
-1. Otevřete na telefonu nebo počítači stránku **aistudio.google.com** a přihlaste se svým běžným Google účtem.
-2. V menu zvolte položku **Get API key** a klikněte na tlačítko **Create API key**.
-3. Vygenerovaný kód zkopírujte, otevřete v launcheru **Nastavení → QR kód**, naskenujte jej telefonem a klíč pohodlně vložte z mobilu.
+* **Je to zcela zdarma:** Google nabízí bezplatný tarif (*Free tier*), který pro běžné domácí používání na televizi bohatě stačí a **nevyžaduje zadání platební karty**.
+* **Bezpečně a lokálně:** Váš klíč zůstává uložený výhradně v paměti vaší televize a slouží pouze pro přímou komunikaci mezi launcherem a službou Google Gemini.
+
+#### Jak klíč získat a vložit během jedné minuty:
+
+1. **Otevřete Google AI Studio:** Na mobilu nebo počítači přejděte na stránku **[aistudio.google.com](https://aistudio.google.com)** a přihlaste se svým běžným Google účtem (stejným, jaký používáte třeba pro Gmail nebo YouTube).
+2. **Vygenerujte nový klíč:** V menu zvolte položku **Get API key** a klikněte na tlačítko **Create API key** *(pokud se při prvním spuštění zobrazí dotaz na vytvoření nového projektu nebo odsouhlasení podmínek, jednoduše ho potvrďte)*.
+3. **Zkopírujte vygenerovaný kód:** Zobrazí se dlouhý textový klíč (začíná znaky `AIza...`). Zkopírujte ho do schránky tlačítkem **Copy**.
+4. **Pošlete ho do TV přes QR kód:** Abyste nemuseli dlouhý kód složitě vyťukávat na dálkovém ovladači, otevřete v launcheru na televizi **Nastavení → QR kód**. Kód na obrazovce naskenujte fotoaparátem v mobilu, do otevřeného políčka vložte zkopírovaný klíč a uložte ho.
 
 ---
 
