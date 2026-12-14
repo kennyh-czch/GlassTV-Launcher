@@ -80,7 +80,7 @@ Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce 
 1. Spusťte **GlassTV** ze seznamu aplikací, otevřete **boční panel** tlačítkem na obrazovce vedle mikrofonu a klikněte na položku **Vzhled TV**.
 2. V otevřeném nastavení sjeďte úplně dolů a klikněte na tlačítko **Nastavit** *(u volby Výchozí launcher)*.
 3. V otevřené systémové nabídce sjeďte úplně dolů na položku **GlassTV Launcher**, přepněte přepínač na **Zapnuto** a potvrďte **OK**.
-4. Stiskněte tlačítko **Domů (domeček)** na dálkovém ovladači – od této chvíle se bude automaticky otevírat **GlassTV**.
+4. Stiskněte tlačítko **Zpět (šipka zpět)** na dálkovém ovladači – od této chvíle se bude automaticky otevírat **GlassTV**.
 
 ▸ **Ruční cesta *(pokud tlačítko v nastavení GlassTV na vaší TV nereaguje)*:**  
 Otevřete v televizoru přímo systémové **Nastavení → Přístupnost** *(u některých televizorů **Systém → Usnadnění přístupu**)*, sjeďte úplně dolů na **GlassTV Launcher**, zapněte přepínač a potvrďte **OK**.
@@ -95,7 +95,7 @@ Protože původní systémový launcher zůstal po celou dobu zapnutý, návrat 
 
 1. Otevřete v televizoru systémové **Nastavení → Aplikace → Zobrazit všechny aplikace**.
 2. Najděte v seznamu **GlassTV**, otevřete jej a zvolte **Odinstalovat** → **OK**.
-3. Stiskněte tlačítko **Domů (domeček)** na ovladači – televizor se okamžitě vrátí do svého původního prostředí. *(Volitelně můžete v Možnostech pro vývojáře opět vypnout ladění.)*
+3. Stiskněte tlačítko **Zpět (šipka zpět)** na ovladači – televizor se okamžitě vrátí do svého původního prostředí. *(Volitelně můžete v Možnostech pro vývojáře opět vypnout ladění.)*
 
 ---
 
