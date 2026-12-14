@@ -35,8 +35,9 @@ Stačí stisknout ikonu mikrofon a mluvit česky – asistent rozumí přirozen�
 
 ▸ Přehledová karta domácnosti se souhrnem aktivních světel, otevřených dveří, běžících zařízení a teplot v bytě *(pokud integraci nepoužíváte, karta se automaticky skryje)*.  
 ▸ Ovládání světel (zapnutí/vypnutí, jas, RGB barvy), zásuvek, vysavače nebo scén hlasem i textem.
+▸ Je důležité mít správně vyplněné jména entit ať je může Gemini správně přeložit.
 
-**⛅ Počasí bez nutnosti registrace**
+**⛅ Počasí**
 
 Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce – funguje okamžitě bez API klíče.
 
