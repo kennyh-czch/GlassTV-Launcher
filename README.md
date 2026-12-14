@@ -18,7 +18,7 @@ Stačí stisknout ikonu mikrofon a mluvit česky – asistent rozumí přirozen�
 
 **🧊 Jednoduchý design**
 
-Čistá domovská obrazovka bez reklam a vnucených doporučení. Průsvitné skleněné karty, jemné rozmazání pozadí a okamžitá odezva.
+Čistá domovská obrazovka se zobrazením svátků. Průsvitné skleněné karty, jemné rozmazání pozadí.
 
 **📱 Pohodlné nastavení z mobilu přes QR kód**
 
