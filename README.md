@@ -33,7 +33,7 @@ Stačí stisknout ikonu mikrofon a mluvit česky – asistent rozumí přirozen�
 
 **🏠 Integrace Home Assistant *(volitelné)***
 
-▸ Přehledová karta domácnosti se souhrnem aktivních světel, otevřených dveří, běžících zařízení a teplot v bytě *(pokud integraci nepoužíváte, karta se automaticky skryje)*.  
+▸ Přehledová karta domácnosti se souhrnem aktivních světel, otevřených dveří, běžících zařízení a teplot v bytě *(pokud integraci nepoužáte, karta se automaticky skryje)*.  
 ▸ Ovládání světel (zapnutí/vypnutí, jas, RGB barvy), zásuvek, vysavače nebo scén hlasem i textem.
 
 **⛅ Počasí bez nutnosti registrace**
@@ -79,8 +79,11 @@ Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce 
 
 1. Spusťte **GlassTV** ze seznamu aplikací a otevřete **Nastavení** (ikonka ozubeného kolečka vpravo nahoře).
 2. Sjeďte úplně dolů do sekce **SYSTÉM → Výchozí launcher** a klikněte na **Nastavit**.
-3. V systémové nabídce *Usnadnění přístupu* vyberte **GlassTV Launcher** a přepněte přepínač na **Zapnuto**.
+3. V otevřené systémové nabídce sjeďte úplně dolů na položku **GlassTV Launcher**, přepněte přepínač na **Zapnuto** a potvrďte **OK**.
 4. Stiskněte tlačítko **Domů (domeček)** na dálkovém ovladači – od této chvíle se bude automaticky otevírat **GlassTV**.
+
+▸ **Ruční cesta *(pokud tlačítko v nastavení GlassTV na vaší TV nereaguje)*:**  
+Otevřete v televizoru přímo systémové **Nastavení → Přístupnost** *(u některých televizorů **Systém → Usnadnění přístupu**)*, sjeďte úplně dolů na **GlassTV Launcher**, zapněte přepínač a potvrďte **OK**.
 
 *(Poznámka pro Android TV / Google TV 14: Systém po úplném restartu zařízení ze zásuvky z bezpečnostních důvodů vypíná služby usnadnění přístupu všem launcherům třetích stran. Po tvrdém restartu boxu stačí přepínač v bodě 3 znovu zapnout.)*
 
