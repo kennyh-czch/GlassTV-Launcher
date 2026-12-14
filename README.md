@@ -42,36 +42,44 @@ Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce 
 
 ---
 
+## 📱 Kompatibilita a požadavky
+
+▸ **Systém:** Android TV 9.0 – 14+ / Google TV *(rozhraní Leanback, zobrazení na šířku)*.  
+▸ **Doporučený hardware:** Minimálně **2 GB RAM** (ověřeno na *Xiaomi Mi Box S*, *Chromecast with Google TV*, *Google TV Streamer*, *Nvidia Shield TV* a chytrých TV značek Sony, Philips, TCL či Hisense s Android/Google TV).  
+▸ **Nepodporováno:** Samsung (Tizen), LG (webOS) a necertifikované krabičky s klasickým mobilním Androidem (AOSP).
+
+---
+
 > **⚠️ Upozornění**  
-> **GlassTV** je poskytován zcela zdarma „tak jak je“ (*as-is*), bez jakýchkoliv záruk na bezchybnou funkčnost na všech zařízeních. Instalaci aplikace, zapnutí režimu pro vývojáře i případné zakázání původního systémového launcheru přes ADB provádíte **výhradně na vlastní odpovědnost**. Autor nenese odpovědnost za případné potíže se systémem, ztrátu dat ani jiné škody vzniklé používáním nebo nesprávným nastavením aplikace. Projekt není oficiálním produktem společnosti Google ani žádného výrobce televizorů.
+> **GlassTV** je poskytován zcela zdarma „tak jak je“ (*as-is*), bez jakýchkoliv záruk na bezchybnou funkčnost na všech zařízeních. Instalaci aplikace, zapnutí režimu pro vývojáře i nastavení služby usnadnění přístupu provádíte **výhradně na vlastní odpovědnost**. Autor nenese odpovědnost za případné potíže se systémem, ztrátu dat ani jiné škody vzniklé používáním nebo nesprávným nastavením aplikace. Projekt není oficiálním produktem společnosti Google ani žádného výrobce televizorů.
 
 ---
 
-## 1. Příprava televizoru (Aktivace režimu pro vývojáře)
+## 1. Stažení a instalace (bez počítače a bez flashky)
 
-Aby bylo možné později nastavit nový launcher jako hlavní obrazovku, musíte v televizoru nejprve zapnout skryté možnosti pro vývojáře:
+Abyste nemuseli zjišťovat, jakou verzi systému váš televizor nebo box používá, stačí použít dvě bezplatné aplikace přímo z obchodu **Google Play**. Původní systémové prostředí zůstává zapnuté, takže vám **bude dál bez omezení fungovat Chromecast**.
 
-1. Otevřete v televizoru **Nastavení** (ikonka ozubeného kolečka) a přejděte do sekce **Předvolby zařízení** (u některých televizorů **Systém**) → **O zařízení** (nebo **Informace**).
-2. Sjeďte úplně dolů na položku **Číslo sestavení** (případně *Verze jádra OS Android TV*).
-3. Mačkejte na ni prostředním tlačítkem (**OK**) na dálkovém ovladači **7× rychle za sebou**, dokud se na obrazovce neobjeví hláška *„Nyní jste vývojářem!“*.
-4. Vraťte se o jeden krok zpět do **Předvolby zařízení** (nebo **Systém**), otevřete nově zobrazenou nabídku **Možnosti pro vývojáře** a zapněte **Ladění přes USB** (případně také **Ladění přes síť / bezdrátové ladění**, pokud jej televizor nabízí).
+1. **Stažení instalačního balíčku:**  
+   ▸ Nainstalujte si z obchodu Google Play aplikaci **Downloader** (od *AFTVnews*).  
+   ▸ Otevřete ji, do adresního řádku zadejte zkrácený kód **`DOPLŇ_SVŮJ_KÓD`** *(nebo přímý odkaz na `GlassTV.apk` ze sekce Releases)* a potvrďte **Go**.  
+   ▸ Jakmile se soubor stáhne, klikněte na **Hotovo** *(pokud používáte starší Android TV 9–12, můžete kliknout rovnou na **Instalovat** a přeskočit krok 2)*.
+
+2. **Povolení instalace pro novější Android TV / Google TV 13 a 14+:**  
+   ▸ Otevřete v televizi **Nastavení → Předvolby zařízení** *(nebo **Systém**)* → **O zařízení** a 7× rychle klikněte na **Číslo sestavení**, dokud se nezobrazí *„Nyní jste vývojářem!“*.  
+   ▸ Vraťte se o krok zpět, otevřete **Možnosti pro vývojáře** a zapněte **Ladění přes USB** *(případně **Bezdrátové ladění** / **Ladění přes síť**)*.  
+   ▸ Z obchodu Google Play nainstalujte aplikaci **ADB TV: App Manager**, otevřete ji a na obrazovce potvrďte povolení ladění (*Vždy povolit* → **OK**).  
+   ▸ V aplikaci **ADB TV** přejděte na **Instalovat** (*Install*), vyberte ze složky `Download` stažený soubor **`GlassTV.apk`** a nainstalujte jej. *(Pokud jste aplikaci předtím nainstalovali běžným správcem souborů, nejdříve ji v Nastavení → Aplikace odinstalujte.)*
 
 ---
 
-## 2. Instalace a nastavení jako výchozí obrazovky
+## 2. Nastavení jako výchozí obrazovky (tlačítko Domů)
 
-1. Stáhněte instalační balíček `GlassTV.apk` do televizoru a nainstalujte jej pomocí výchozího správce souborů nebo libovolného instalátoru z obchodu Google Play *(pokud vás systém vyzve, povolte v nastavení instalaci aplikací z neznámých zdrojů)*.
-2. Po dokončení instalace se **Glass TV Launcher** zobrazí v nabídce jako běžná aplikace.
+1. Spusťte **GlassTV** ze seznamu aplikací a otevřete **Nastavení** (ikonka ozubeného kolečka vpravo nahoře).
+2. Sjeďte úplně dolů do sekce **SYSTÉM → Výchozí launcher** a klikněte na **Nastavit**.
+3. V systémové nabídce *Usnadnění přístupu* vyberte **GlassTV Launcher** a přepněte přepínač na **Zapnuto**.
+4. Stiskněte tlačítko **Domů (domeček)** na dálkovém ovladači – od této chvíle se bude automaticky otevírat **GlassTV**.
 
-> **POZOR – DŮLEŽITÉ UPOZORNĚNÍ!!!**  
-> **Nový launcher si NEJPRVE důkladně vyzkoušejte spuštěním z nabídky aplikací!!! Původní systémový launcher zakažte AŽ VE CHVÍLI, kdy si ověříte, že vám Glass TV Launcher na vašem televizoru plně vyhovuje a funguje bez problémů!!! Pokud byste původní prostředí zakázali dříve, mohli byste zůstat bez domovské obrazovky!**
-
-3. Jakmile jste s launcherem spokojeni a chcete jej nastavit natrvalo, stáhněte si z obchodu Google Play aplikaci **ADB TV: App Manager** (případně *Launcher Manager*).
-4. Při prvním spuštění aplikace **ADB TV** potvrďte na obrazovce televizoru dotaz na povolení ladění (*Vždy povolit* → **OK**).
-5. V seznamu aplikací najděte a **zakažte** původní systémový launcher:  
-   ▸ **Zařízení se systémem Google TV:** `com.google.android.apps.tv.launcherx`  
-   ▸ **Zařízení se systémem Android TV:** `com.google.android.tvlauncher`
-6. Stiskněte tlačítko **Domů (domeček)** na ovladači – systém automaticky nastaví **Glass TV Launcher** jako výchozí domovskou obrazovku. *(Původní launcher se tím z televizoru nesmaže, pouze se uspí; kdykoli jej můžete v aplikaci ADB TV jedním kliknutím znovu povolit.)*
+*(Poznámka pro Android TV / Google TV 14: Systém po úplném restartu zařízení ze zásuvky z bezpečnostních důvodů vypíná služby usnadnění přístupu všem launcherům třetích stran. Po tvrdém restartu boxu stačí přepínač v bodě 3 znovu zapnout.)*
 
 ---
 
