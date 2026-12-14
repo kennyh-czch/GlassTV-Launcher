@@ -85,7 +85,7 @@ Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce 
 ▸ **Ruční cesta *(pokud tlačítko v nastavení GlassTV na vaší TV nereaguje)*:**  
 Otevřete v televizoru přímo systémové **Nastavení → Přístupnost** *(u některých televizorů **Systém → Usnadnění přístupu**)*, sjeďte úplně dolů na **GlassTV Launcher**, zapněte přepínač a potvrďte **OK**.
 
-*(Poznámka pro Android TV / Google TV 14: Systém může po úplném restartu zařízení ze zásuvky z bezpečnostních důvodů vypnout službu usnadnění přístupu všem launcherům třetích stran. Pokud by tahle situace nastala stačí stačí přepínač v bodě 3 znovu zapnout.)*
+*(Poznámka pro Android TV / Google TV 14: Systém může po úplném restartu zařízení ze zásuvky z bezpečnostních důvodů vypnout službu usnadnění přístupu všem launcherům třetích stran. Pokud by tahle situace nastala stačí přepínač v bodě 3 znovu zapnout.)*
 
 ---
 
