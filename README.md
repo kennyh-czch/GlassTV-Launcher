@@ -55,20 +55,23 @@ Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce 
 
 ---
 
-## 1. Stažení a instalace (bez počítače a bez flashky)
+## 1. Stažení a instalace (přes mobil nebo počítač)
 
-Abyste nemuseli zjišťovat, jakou verzi systému váš televizor nebo box používá, stačí použít dvě bezplatné aplikace přímo z obchodu **Google Play**. Původní systémové prostředí zůstává zapnuté, takže vám **bude dál bez omezení fungovat Chromecast**.
+> **Proč instalovat tímto postupem a ne přes běžný správce souborů?**  
+> Systémy **Android TV / Google TV 13 a 14+** u aplikací nainstalovaných klasicky z flashky nebo přes běžný správce souborů z bezpečnostních důvodů zablokují službu *Usnadnění přístupu* – přepínač pro nastavení výchozího launcheru se pak okamžitě sám vypíná. Instalace přes bezplatnou aplikaci **ADB TV** z obchodu Google Play toto omezení čistě vyřeší, aniž by se musel zakazovat původní systémový launcher. Díky tomu vám **zůstane na 100 % funkční i Chromecast**.
 
-1. **Stažení instalačního balíčku:**  
-   ▸ Nainstalujte si z obchodu Google Play aplikaci **Downloader** (od *AFTVnews*).  
-   ▸ Otevřete ji, do adresního řádku zadejte zkrácený kód **`DOPLŇ_SVŮJ_KÓD`** *(nebo přímý odkaz na `GlassTV.apk` ze sekce Releases)* a potvrďte **Go**.  
-   ▸ Jakmile se soubor stáhne, klikněte na **Hotovo** *(pokud používáte starší Android TV 9–12, můžete kliknout rovnou na **Instalovat** a přeskočit krok 2)*.
+1. **Stažení instalačního souboru do mobilu, tabletu nebo PC:**  
+   ▸ Otevřete na svém telefonu, tabletu nebo počítači tuto stránku na GitHubu, v pravém sloupci klikněte na **Releases** a stáhněte si instalační balíček **`.apk`**.
 
-2. **Povolení instalace pro novější Android TV / Google TV 13 a 14+:**  
-   ▸ Otevřete v televizi **Nastavení → Předvolby zařízení** *(nebo **Systém**)* → **O zařízení** a 7× rychle klikněte na **Číslo sestavení**, dokud se nezobrazí *„Nyní jste vývojářem!“*.  
-   ▸ Vraťte se o krok zpět, otevřete **Možnosti pro vývojáře** a zapněte **Ladění přes USB** *(případně **Bezdrátové ladění** / **Ladění přes síť**)*.  
-   ▸ Z obchodu Google Play nainstalujte aplikaci **ADB TV: App Manager**, otevřete ji a na obrazovce potvrďte povolení ladění (*Vždy povolit* → **OK**).  
-   ▸ V aplikaci **ADB TV** přejděte na **Instalovat** (*Install*), vyberte ze složky `Download` stažený soubor **`GlassTV.apk`** a nainstalujte jej. *(Pokud jste aplikaci předtím nainstalovali běžným správcem souborů, nejdříve ji v Nastavení → Aplikace odinstalujte.)*
+2. **Povolení režimu pro vývojáře v televizoru:**  
+   ▸ V televizoru otevřete **Nastavení → Předvolby zařízení** *(nebo **Systém**)* → **O zařízení** a 7× rychle klikněte na **Číslo sestavení**, dokud se na obrazovce neobjeví hláška *„Nyní jste vývojářem!“*.  
+   ▸ Vraťte se o jeden krok zpět, otevřete nově zobrazenou nabídku **Možnosti pro vývojáře** a zapněte **Ladění přes USB** *(případně **Bezdrátové ladění** / **Ladění přes síť**)*.
+
+3. **Odeslání a instalace do TV přes aplikaci ADB TV:**  
+   ▸ Z obchodu Google Play si v televizoru nainstalujte bezplatnou aplikaci **ADB TV: App Manager**, otevřete ji a potvrďte na obrazovce povolení ladění (*Vždy povolit* → **OK**).  
+   ▸ V levém panelu aplikace **ADB TV** vyberte **Instalovat aplikaci** *(Install)* a zvolte možnost **Instalovat z jiného zařízení** *(Install from another device)*.  
+   ▸ Na obrazovce televizoru se zobrazí webová adresa ve tvaru **`adb.li/tvi`** a **párovací kód**.  
+   ▸ Otevřete tuto adresu v internetovém prohlížeči na svém mobilu, tabletu nebo počítači, zadejte párovací kód z televize, v řádku pro výběr souboru vyberte stažený `.apk` balíček a odešlete jej k instalaci. *(Pokud jste aplikaci předtím zkoušeli nainstalovat přes běžný správce souborů, nejdříve ji v Nastavení TV odinstalujte.)*
 
 ---
 
@@ -83,7 +86,17 @@ Abyste nemuseli zjišťovat, jakou verzi systému váš televizor nebo box použ
 
 ---
 
-## 3. Získání bezplatného klíče Gemini API *(volitelné)*
+## 3. Odinstalace a návrat k původnímu prostředí
+
+Protože původní systémový launcher zůstal po celou dobu zapnutý, návrat zpět je otázkou několika kliknutí bez jakéhokoliv rizika:
+
+1. Otevřete v televizoru systémové **Nastavení → Aplikace → Zobrazit všechny aplikace**.
+2. Najděte v seznamu **GlassTV**, otevřete jej a zvolte **Odinstalovat** → **OK**.
+3. Stiskněte tlačítko **Domů (domeček)** na ovladači – televizor se okamžitě vrátí do svého původního prostředí. *(Volitelně můžete v Možnostech pro vývojáře opět vypnout ladění.)*
+
+---
+
+## 4. Získání bezplatného klíče Gemini API *(volitelné)*
 
 Základní vyhledávání filmů, seriálů a trailerů funguje ihned po instalaci. Pro plnou funkčnost AI asistenta, odpovědí z webu a hlasového ovládání chytré domácnosti stačí vložit bezplatný API klíč (tzv. *Free tier*):
 
@@ -93,14 +106,14 @@ Základní vyhledávání filmů, seriálů a trailerů funguje ihned po instala
 
 ---
 
-## 4. Soukromí a zabezpečení
+## 5. Soukromí a zabezpečení
 
 ▸ **Lokální přenos přes QR kód:** Webové rozhraní běží pouze dočasně ve vaší domácí Wi-Fi síti po dobu otevření dialogu a je chráněno jednorázovým bezpečnostním klíčem relace.  
 ▸ **Data zůstávají v TV:** Všechny uložené klíče, tokeny i vlastní tapety jsou uloženy výhradně lokálně v paměti vašeho zařízení.
 
 ---
 
-## 5. O projektu
+## 6. O projektu
 
 Glass TV Launcher vznikl z osobní záliby a zvědavosti, jak fungují aplikace pro Android TV – s cílem ověřit, zda dokáže člověk bez předchozích znalostí programování vytvořit s pomocí umělé inteligence a dostatku času plně funkční a vizuálně atraktivní prostředí. Celá aplikace byla navržena od úplného základu podle vlastní představivosti a zkušeností s různými operačními systémy (především Apple tvOS), bez použití jakýchkoli hotových šablon.
 
