@@ -33,7 +33,7 @@ Stačí stisknout ikonu mikrofon a mluvit česky – asistent rozumí přirozen�
 
 **🏠 Integrace Home Assistant *(volitelné)***
 
-▸ Přehledová karta domácnosti se souhrnem aktivních světel, otevřených dveří, běžících zařízení a teplot v bytě *(pokud integraci nepoužáte, karta se automaticky skryje)*.  
+▸ Přehledová karta domácnosti se souhrnem aktivních světel, otevřených dveří, běžících zařízení a teplot v bytě *(pokud integraci nepoužíváte, karta se automaticky skryje)*.  
 ▸ Ovládání světel (zapnutí/vypnutí, jas, RGB barvy), zásuvek, vysavače nebo scén hlasem i textem.
 
 **⛅ Počasí bez nutnosti registrace**
@@ -77,8 +77,8 @@ Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce 
 
 ## 2. Nastavení jako výchozí obrazovky (tlačítko Domů)
 
-1. Spusťte **GlassTV** ze seznamu aplikací a otevřete **Nastavení** (ikonka ozubeného kolečka vpravo nahoře).
-2. Sjeďte úplně dolů do sekce **SYSTÉM → Výchozí launcher** a klikněte na **Nastavit**.
+1. Spusťte **GlassTV** ze seznamu aplikací, otevřete **boční panel** a sjeďte úplně dolů na položku **Vzhled TV** *(ikonka ozubeného kolečka vpravo nahoře vede do systémového nastavení televizoru)*.
+2. V otevřeném nastavení sjeďte úplně dolů a klikněte na tlačítko **Nastavit** *(u volby Výchozí launcher)*.
 3. V otevřené systémové nabídce sjeďte úplně dolů na položku **GlassTV Launcher**, přepněte přepínač na **Zapnuto** a potvrďte **OK**.
 4. Stiskněte tlačítko **Domů (domeček)** na dálkovém ovladači – od této chvíle se bude automaticky otevírat **GlassTV**.
 
