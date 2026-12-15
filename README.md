@@ -75,6 +75,8 @@ Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce 
    ▸ Na obrazovce televizoru se zobrazí webová adresa ve tvaru **`adb.li/tvi`** a **párovací kód**.  
    ▸ Otevřete tuto adresu v internetovém prohlížeči na svém mobilu, tabletu nebo počítači, zadejte párovací kód z televize, v řádku pro výběr souboru vyberte stažený `.apk` balíček a odešlete jej k instalaci. *(Pokud jste aplikaci předtím zkoušeli nainstalovat přes běžný správce souborů, nejdříve ji v Nastavení TV odinstalujte.)*
 
+*(Po dokončení instalace můžete v **Možnostech pro vývojáře** ladění opět bezpečně vypnout.)*
+
 ---
 
 ## 2. Nastavení jako výchozí obrazovky (tlačítko Domů)
@@ -91,17 +93,7 @@ Otevřete v televizoru přímo systémové **Nastavení → Přístupnost** *(u 
 
 ---
 
-## 3. Odinstalace a návrat k původnímu prostředí
-
-Protože původní systémový launcher zůstal po celou dobu zapnutý, návrat zpět je otázkou několika kliknutí bez jakéhokoliv rizika:
-
-1. Otevřete v televizoru systémové **Nastavení → Aplikace → Zobrazit všechny aplikace**.
-2. Najděte v seznamu **GlassTV**, otevřete jej a zvolte **Odinstalovat** → **OK**.
-3. Stiskněte tlačítko **Zpět** na ovladači – televizor se okamžitě vrátí do svého původního prostředí. *(Volitelně můžete v Možnostech pro vývojáře opět vypnout ladění.)*
-
----
-
-## 4. Získání bezplatného klíče Gemini API *(volitelné)*
+## 3. Získání bezplatného klíče Gemini API *(volitelné)*
 
 Pokud chcete využít **GlassTV naplno** – tedy odemknout chytrého hlasového asistenta, podrobné filmové karty (děj, hodnocení, tvůrci), aktuální odpovědi z webu, předpověď počasí nebo ovládání chytré domácnosti (Home Assistant) běžnou řečí – stačí do aplikace vložit vlastní **Google Gemini API klíč**.
 
@@ -114,6 +106,16 @@ Pokud chcete využít **GlassTV naplno** – tedy odemknout chytrého hlasového
 2. **Vygenerujte nový klíč:** V menu zvolte položku **Get API key** a klikněte na tlačítko **Create API key** *(pokud se při prvním spuštění zobrazí dotaz na vytvoření nového projektu nebo odsouhlasení podmínek, jednoduše ho potvrďte)*.
 3. **Zkopírujte vygenerovaný kód:** Zobrazí se dlouhý textový klíč (začíná znaky `AIza...`). Zkopírujte ho do schránky tlačítkem **Copy**.
 4. **Pošlete ho do TV přes QR kód:** Abyste nemuseli dlouhý kód složitě vyťukávat na dálkovém ovladači, otevřete v launcheru na televizi **Nastavení → QR kód**. Kód na obrazovce naskenujte fotoaparátem v mobilu, do otevřeného políčka vložte zkopírovaný klíč a uložte ho.
+
+---
+
+## 4. Odinstalace a návrat k původnímu prostředí
+
+Protože původní systémový launcher zůstal po celou dobu zapnutý, návrat zpět je otázkou několika kliknutí bez jakéhokoliv rizika:
+
+1. Otevřete v televizoru systémové **Nastavení → Aplikace → Zobrazit všechny aplikace**.
+2. Najděte v seznamu **GlassTV**, otevřete jej a zvolte **Odinstalovat** → **OK**.
+3. Stiskněte tlačítko **Zpět** na ovladači – televizor se okamžitě vrátí do svého původního prostředí. *(Volitelně můžete v Možnostech pro vývojáře opět vypnout ladění.)*
 
 ---
 
