@@ -2,7 +2,7 @@
 
 <img width="1311" height="728" alt="image" src="https://github.com/user-attachments/assets/4870503f-f93f-4df3-a30c-6f87535bcce6" />
 
-**GlassTV** je rychlý a přehledný launcher bez reklam a zbytečného balastu, navržený pro chytré televizory a multimediální boxy se systémem **Android TV** a **Google TV** (rozhraní *Leanback*, zobrazení na šířku). Je plně přizpůsobený pro ovládání klasickým dálkovým ovladačem i hlasem.
+**GlassTV** je rychlý a přehledný launcher bez reklam a zbytečného balastu, navržený pro chytré televizory a multimediální boxy se systémem **Android TV** a **Google TV**. Je plně přizpůsobený pro ovládání klasickým dálkovým ovladačem i hlasem.
 
 ---
 
@@ -13,8 +13,8 @@
 Stačí stisknout ikonu mikrofon a mluvit česky – asistent rozumí přirozené řeči (a zvládne i klasické zadávání textem):
 
 ▸ **Ovládání hlasem na jeden příkaz:** Hlasem spustíte libovolnou aplikaci, vyhledáte film, zjistíte aktuální informace nebo ovládnete chytrou domácnost.  
-▸ **Filmy a seriály:** Okamžité vyhledání titulu s plakátem, hodnocením v %, popisem děje a spuštěním traileru jedním kliknutím na YouTube *(funguje ihned i bez API klíče)*.  
-▸ **AI odpovědi a živá data z webu *(volitelné)*:** Díky propojení s Google Gemini a vyhledáváním na internetu odpoví na aktuální dotazy, zprávy nebo počasí kdekoli na světě.
+▸ **Filmy a seriály:** Okamžité vyhledání titulu s plakátem, hodnocením, popisem děje a spuštěním traileru jedním kliknutím na YouTube.  
+▸ **AI odpovědi a živá data z webu:** Díky propojení s Google Gemini a vyhledáváním na internetu odpoví na aktuální dotazy, zprávy nebo počasí kdekoli na světě.
 
 **🧊 Jednoduchý design**
 
@@ -47,7 +47,7 @@ Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce 
 ## 📱 Kompatibilita a požadavky
 
 ▸ **Systém:** Android TV 9.0 – 14+ / Google TV *(rozhraní Leanback, zobrazení na šířku)*.  
-▸ **Doporučený hardware:** Minimálně **2 GB RAM** (ověřeno na *Xiaomi Mi Box S*, *Chromecast Google TV*, *nVidia Shield*).  
+▸ **Doporučený hardware:** Minimálně **2 GB RAM** (testováno na *Xiaomi Mi Box 2 a 3 generace*).  
 ▸ **Nepodporováno:** Samsung (Tizen), LG (webOS) a necertifikované krabičky s klasickým mobilním Androidem (AOSP).
 
 ---
