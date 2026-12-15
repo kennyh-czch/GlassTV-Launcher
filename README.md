@@ -52,7 +52,7 @@ Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce 
 ---
 
 > **⚠️ Upozornění**  
-> **GlassTV** je poskytován zcela zdarma „tak jak je“ (*as-is*), bez jakýchkoliv záruk na bezchybnou funkčnost na všech zařízeních. Instalaci aplikace, zapnutí režimu pro vývojáře i nastavení služby usnadnění přístupu provádíte **výhradně na vlastní odpovědnost**. Autor nenese odpovědnost za případné potíže se systémem, ztrátu dat ani jiné škody vzniklé používáním nebo nesprávným nastavením aplikace. Projekt není oficiálním produktem společnosti Google ani žádného výrobce televizorů.
+> **GlassTV** je poskytován zcela zdarma „tak jak je“ bez jakýchkoliv záruk na bezchybnou funkčnost na všech zařízeních. Instalaci aplikace, zapnutí režimu pro vývojáře i nastavení služby usnadnění přístupu provádíte **výhradně na vlastní odpovědnost**. Autor nenese odpovědnost za případné potíže se systémem, ztrátu dat ani jiné škody vzniklé používáním nebo nesprávným nastavením aplikace. Projekt není oficiálním produktem společnosti Google ani žádného výrobce televizorů.
 
 ---
 
