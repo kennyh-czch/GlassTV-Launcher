@@ -34,8 +34,8 @@ Stačí stisknout ikonu mikrofon a mluvit česky – asistent rozumí přirozen�
 **🏠 Integrace Home Assistant *(volitelné)***
 
 ▸ Přehledová karta domácnosti se souhrnem aktivních světel, otevřených dveří, běžících zařízení a teplot v bytě *(pokud integraci nepoužíváte, karta se automaticky skryje)*.  
-▸ Ovládání světel (zapnutí/vypnutí, jas, RGB barvy), zásuvek, vysavače nebo scén hlasem i textem.
-▸ Je důležité mít správně vyplněné jména entit ať je může Gemini správně přeložit.
+▸ Ovládání světel (zapnutí/vypnutí, jas, RGB barvy), zásuvek, vysavače nebo scén hlasem i textem.  
+▸ **Správné pojmenování zařízení v HA:** GlassTV i Gemini poznají místnost a typ zařízení přímo podle jeho názvu *(samotné přiřazení do Oblastí se přes API nepřenáší)*. V Home Assistantovi proto v **Nastavení → Zařízení a služby → Zařízení** jednotlivá zařízení srozumitelně pojmenujte včetně místnosti (např. *„Světlo obývák“*, *„Teploměr ložnice“*, *„Vchodové dveře“*) a potvrďte aktualizaci názvů entit – hlasový asistent pak přesně ví, co má ovládat, a karta Domácnost správně roztřídí pokojové teploty.
 
 **⛅ Počasí**
 
@@ -104,8 +104,8 @@ Protože původní systémový launcher zůstal po celou dobu zapnutý, návrat 
 
 Pokud chcete využít **GlassTV naplno** – tedy odemknout chytrého hlasového asistenta, podrobné filmové karty (děj, hodnocení, tvůrci), aktuální odpovědi z webu, předpověď počasí nebo ovládání chytré domácnosti (Home Assistant) běžnou řečí – stačí do aplikace vložit vlastní **Google Gemini API klíč**.
 
-* **Je to zcela zdarma:** Google nabízí bezplatný tarif (*Free tier*), který pro běžné domácí používání na televizi bohatě stačí a **nevyžaduje zadání platební karty**.
-* **Bezpečně a lokálně:** Váš klíč zůstává uložený výhradně v paměti vaší televize a slouží pouze pro přímou komunikaci mezi launcherem a službou Google Gemini.
+- **Je to zcela zdarma:** Google nabízí bezplatný tarif (*Free tier*), který pro běžné domácí používání na televizi bohatě stačí a **nevyžaduje zadání platební karty**.
+- **Bezpečně a lokálně:** Váš klíč zůstává uložený výhradně v paměti vaší televize a slouží pouze pro přímou komunikaci mezi launcherem a službou Google Gemini.
 
 #### Jak klíč získat a vložit během jedné minuty:
 
