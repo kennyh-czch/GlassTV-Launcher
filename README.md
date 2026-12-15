@@ -26,7 +26,8 @@ Stačí stisknout ikonu mikrofon a mluvit česky – asistent rozumí přirozen�
 
 **🖼️ Online tapety, oblíbené a přizpůsobení plochy**
 
-▸ **Hlasové i textové hledání tapet:** Procházení online kolekcí, vyhledávání tapet na libovolné téma, ukládání do **Oblíbených** a automatické střídání tapet každou minutu.  
+▸ **Hlasové i textové hledání tapet:** Vyhledávač je napojený na rozsáhlou databázi tapet. Běžné pojmy a témata (příroda, vesmír, zvířata, města, auta, sci-fi apod.) můžete hledat **česky** – aplikace si je sama přeloží. Pokud chcete najít něco konkrétního (např. konkrétní model auta, značku, název filmu nebo hry), stačí zadat dotaz **přímo anglicky nebo v originálním názvu**.  
+▸ **Oblíbené a automatické střídání:** Nalezené tapety si můžete ukládat do **Oblíbených** nebo zapnout automatické střídání pozadí každou minutu.  
 ▸ **Vlastní tapety z telefonu:** Nahrání vlastních fotek z galerie mobilu přímo na pozadí televize s automatickou optimalizací rozlišení.  
 ▸ **Barevné motivy:** Vestavěné minimalistické barevné přechody.  
 ▸ **Úprava aplikací na ploše:** Připnutí a seřazení nejpoužívanějších aplikací a skrytí nechtěných systémových položek s možností kdykoli je obnovit.
@@ -52,7 +53,7 @@ Přehledný widget počasí s rychlou volbou měst nebo zadáním vlastní obce 
 ---
 
 > **⚠️ Upozornění**  
-> **GlassTV** je poskytován zcela zdarma „tak jak je“ bez jakýchkoliv záruk na bezchybnou funkčnost na všech zařízeních. Instalaci aplikace, zapnutí režimu pro vývojáře i nastavení služby usnadnění přístupu provádíte **výhradně na vlastní odpovědnost**. Autor nenese odpovědnost za případné potíže se systémem, ztrátu dat ani jiné škody vzniklé používáním nebo nesprávným nastavením aplikace. Projekt není oficiálním produktem společnosti Google ani žádného výrobce televizorů.
+> **GlassTV** je poskytován zcela zdarma „tak jak je“ bez jakýchkoliv záruk na bezchybnou funkčnost na všech zařízeních. Instalaci aplikace, zapnutí režimu pro vývojáře i nastavení služby usnadnění přístupu provádíte **výhradně na vlastní odpovědnost**. Autor nenese odpovědnost za případné potíže se systémem, ztrátu dat ani jiné škody vzniklé používáním nebo nesprávným nastavením aplikace. Projekt není oficiálním produktem společnosti Google ani žádného výrobce televizorů. Zobrazené online tapety pocházejí z veřejných databází třetích stran a autorská práva k nim náleží jejich původním autorům.
 
 ---
 
